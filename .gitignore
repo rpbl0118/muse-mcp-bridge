@@ -1,0 +1,6 @@
+.env
+inbox.db*
+__pycache__/
+node_modules/
+.wrangler/
+.dev.vars

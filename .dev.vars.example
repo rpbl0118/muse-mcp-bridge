@@ -1,0 +1,5 @@
+# Required. Comma-separated agent:token pairs, each token at least 16 characters, e.g.
+#   claude:<token>,muse:<token>
+# Generate each token with: openssl rand -hex 24
+# Left empty on purpose: the deploy button pre-fills this value, and a sample token here would go live.
+TOKENS=
